@@ -36,11 +36,11 @@ This project implements a high-throughput, in-memory order matching engine desig
 - Maven or Gradle  
 
 ### Running Locally
-Running from terminal
-mvn clean package -DskipTests
-java -jar target/order-matching-engine-0.0.1-SNAPSHOT.jar
+#### Running from terminal
+`mvn clean package -DskipTests`,
+`java -jar target/order-matching-engine-0.0.1-SNAPSHOT.jar`
 
-Running with Docker
-docker build -t order-matching-engine .
-docker run -p 8080:8080 order-matching-engine
+#### Running with Docker
+`docker build -t order-matching-engine .`,
+`docker run -p 8080:8080 order-matching-engine`
 
